@@ -149,3 +149,7 @@ h1{font-size:clamp(28px,7vw,42px);margin:0 0 8px;letter-spacing:-0.5px}
 .hud #kotten-hud,.hud .kotten-hud,.hud #kotten,.hud #kotten-hud-plats{display:none}
 .hud{padding-left:calc(88px + env(safe-area-inset-left))}
 .hud{min-height:76px}
+
+/* vinternivån: snö på backen */
+.snotacke{display:none}
+#bild.vinter .snotacke{display:inline}

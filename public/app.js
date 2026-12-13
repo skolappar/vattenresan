@@ -207,7 +207,7 @@
         ronga.classList.add('puls');
         const f = document.getElementById('forklaring');
         f.hidden = false; f.textContent = 'Här är rätt svar. ' + s.namn + '.';
-        tal('Här är rätt svar. Ännu en chans – välj den ökande rutan.');
+        tal('Här är rätt svar. Ännu en chans – välj rutan som pulserar.');
         S.hint = true; meddela('hint');
       }
     }
@@ -242,7 +242,7 @@
     const snitt = Math.round(100 * S.stjarnor / niva().steg.length);
     const sista = S.niva === VATTEN.NIVÅER.length - 1;
     $('ov-titel').textContent = sista ? 'Alla nivåer klara!' : ('Nivå ' + niva().nr + ' klar');
-    $('ov-text').textContent = S.stjarnor + ' av ' + niva().steg.length + ' stjärnor · ' + niva().namn +
+    $('ov-text').textContent = S.stjarnor + ' av ' + niva().steg.length + ' stjärnor · ' + niva().namn + '.' +
       (sista ? ' Du har följt vattnet ett helt varv: sjö → luft → moln → mark → sjö.' : ' Nästa miljö: ' + VATTEN.NIVÅER[S.niva + 1].namn + '.');
     $('ov-stjarnor').innerHTML = '★'.repeat(S.stjarnor) + '<span style="opacity:.25">' + '★'.repeat(Math.max(0, niva().steg.length - S.stjarnor)) + '</span>';
     $('ov-nasta').hidden = sista;
@@ -263,6 +263,7 @@
     $('startskarm').hidden = true;   // annars ligger startskärmen kvar ovanpå spelet
     setState('fråga');
     $('niva').textContent = 'Nivå ' + niva().nr + ' · ' + niva().namn;
+    $('bild').classList.toggle('vinter', niva().plats === 'vinter');
     uppdateraStjärnor();
     flyttaDroppeTill(steg().från, true);
     skrivUtFråga();

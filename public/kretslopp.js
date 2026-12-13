@@ -147,7 +147,7 @@
     {
       nr: 3,
       namn: 'Vintern',
-      plats: 'skog',
+      plats: 'vinter',
       intro: 'Det är vinter. Molnen är kalla och marken är frusen – vad gör vattnet då?',
       steg: [
         {
@@ -175,13 +175,13 @@
           alt: ['Det tränger rätt ner i marken', 'Det sugs upp av träden direkt', 'Det rinner ovanpå den frusna marken'],
           ikon: ['ner', 'trad', 'yta'],
           namn: 'Avrinning',
-          förklaring: 'Frusen mark har inga öppna porer, så vattnet kan inte tränga ner. Smältvattnet rinner ovanpå marken – det är därför vårfloden kommer just när tjälen släpper.'
+          förklaring: 'Frusen mark har inga öppna porer, så vattnet kan inte tränga ner. Smältvattnet rinner ovanpå marken – därför kommer vårfloden när snön smälter medan marken ännu är frusen.'
         },
         {
           fraga: 'Senare på våren har marken tinat. Vad kan smältvattnet göra nu?',
           från: 'gata', till: 'jord', väg: 'ned',
           rätt: 0,
-          alt: ['Tränga ner och bli grundvatten', 'Bara avdunstna', 'Bli is igen'],
+          alt: ['Tränga ner och bli grundvatten', 'Bara avdunsta', 'Bli is igen'],
           ikon: ['ner', 'upp', 'is'],
           namn: 'Infiltration',
           förklaring: 'När tjälen har släppt öppnas markens porer igen. Då kan smältvattnet infiltrera och fylla på grundvattnet – det är en viktig del av årets vattenbalans.'
